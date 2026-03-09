@@ -1,0 +1,8 @@
+node_modules/
+playground/
+src/
+.github/
+.mp_cache/
+tsconfig.json
+PLAN.md
+.gitignore

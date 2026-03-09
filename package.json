@@ -1,0 +1,39 @@
+{
+  "name": "mp-scrapper",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "playground": "ts-node playground/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mercadopago",
+    "scrapper",
+    "puppeteer",
+    "mep",
+    "api",
+    "bot",
+    "conciliacion"
+  ],
+  "author": "",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/USER/mp-scrapper.git"
+  },
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "puppeteer": "^24.38.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
