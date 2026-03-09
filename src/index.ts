@@ -1,2 +1,2 @@
-export * from "./MercadoPagoScrapper";
+export * from "./MercadoPagoScraper";
 export * from "./dtos/TransactionDTO";

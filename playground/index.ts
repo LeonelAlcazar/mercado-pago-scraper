@@ -1,13 +1,13 @@
-import { MercadoPagoScrapper } from "../src";
+import { MercadoPagoScraper } from "../src";
 
 console.log("=========================================");
-console.log("  MercadoPago Scrapper - Playground  ");
+console.log("  MercadoPago scraper - Playground  ");
 console.log("=========================================");
 console.log("Iniciando ambiente interactivo...\n");
 
 // Instancia de librería, con tiempo de timeout prudente para pasar Auth y 2FA si pide SMS.
 // Se agregó cacheDir para guardar cookies y evitar repetir el login si ya existe sesión válida
-const mps = new MercadoPagoScrapper({
+const mps = new MercadoPagoScraper({
   timeout: 300000,
   cacheDir: "./.mp_cache",
 });
@@ -48,7 +48,7 @@ mps.on("logged", async (data) => {
   );
 
   console.log(
-    "\n⏳ Realizando petición a la API de actividades de MercadoPago a través del Scrapper (getActivities)...",
+    "\n⏳ Realizando petición a la API de actividades de MercadoPago a través del scraper (getActivities)...",
   );
   try {
     const listado = await mps.getActivities(1);
@@ -80,5 +80,5 @@ mps.on("browser_closed", () => {
   console.log("🌐 Navegador Chromium cerrado correctamente. Proceso liberado.");
 });
 
-// Inicia un workflow manual. Empezamos la ejecución del Scrapper levantando Puppeteer con interfaz gráfica.
+// Inicia un workflow manual. Empezamos la ejecución del scraper levantando Puppeteer con interfaz gráfica.
 mps.init();

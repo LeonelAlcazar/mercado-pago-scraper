@@ -1,17 +1,17 @@
-# MercadoPago Scrapper - Plan and Context
+# MercadoPago scraper - Plan and Context
 
 ## Contexto
 
 El objetivo de este proyecto es crear una librería en Node.js utilizando TypeScript que facilite la extracción de cookies de autenticación de una sesión de MercadoPago. Esto es fundamental para poder automatizar tareas de conciliación al realizar peticiones a la API interna de MercadoPago (por ejemplo, el listado de transacciones). Para ello, la librería controlará un navegador (mediante Puppeteer) permitiendo al usuario iniciar sesión de manera manual y posteriormente, una vez logueado, capturará las cookies y cerrará el entorno del navegador, retornando las cookies necesarias para su uso en consultas directas.
 
-El sistema se basa en un diseño manejado por eventos (Event-driven design), haciendo que el ciclo de vida del scrapper sea transparente, y el código esté enfocado en la claridad, permitiendo una fácil auditoría del uso de las cookies de sesión.
+El sistema se basa en un diseño manejado por eventos (Event-driven design), haciendo que el ciclo de vida del scraper sea transparente, y el código esté enfocado en la claridad, permitiendo una fácil auditoría del uso de las cookies de sesión.
 
 ## Requerimientos y Tecnologías Necesarias
 
 - **Lenguaje:** TypeScript / Node.js
 - **Navegador Automático:** Puppeteer (Permite abrir una instancia de Chromium, mostrarla al usuario, y extraer las cookies una vez detectado el inicio de sesión exitoso).
 - **Manejo de Eventos:** Node.js `EventEmitter` nativo.
-- **Tipado Fuerte:** Toda la extracción de cookies y configuración deberá ser fuertemente tipada para robustez técnica (Interfaces `MercadoPagoScrapperOptions`, eventos extendidos).
+- **Tipado Fuerte:** Toda la extracción de cookies y configuración deberá ser fuertemente tipada para robustez técnica (Interfaces `MercadoPagoScraperOptions`, eventos extendidos).
 - **Entorno de Pruebas (Playground):** Un script aparte que consuma la librería para poder realizar una prueba interactiva (e.g. `playground/index.ts`) usando `ts-node`.
 
 ## Definición de Tareas
@@ -21,8 +21,8 @@ El sistema se basa en un diseño manejado por eventos (Event-driven design), hac
    - Instalar dependencias necesarias (`puppeteer`, `typescript`, `@types/node`, `ts-node`).
 
 2. [ ] **Estructura Base de la Librería:**
-   - Crear la clase principal `MercadoPagoScrapper` que extienda de `EventEmitter`.
-   - Definir interfaces de los datos (`Cookie`, `ScrapperOptions`, `LoginData`).
+   - Crear la clase principal `MercadoPagoScraper` que extienda de `EventEmitter`.
+   - Definir interfaces de los datos (`Cookie`, `ScraperOptions`, `LoginData`).
    - Tipar adecuadamente los eventos soportados como `"logged"`, `"login_error"`, `"browser_closed"`.
 
 3. [ ] **Lógica de Puppeteer (Método `init()`):**

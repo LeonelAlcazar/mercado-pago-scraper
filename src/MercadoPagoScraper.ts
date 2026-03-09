@@ -4,7 +4,7 @@ import * as fs from "fs/promises";
 import * as path from "path";
 import { TransactionDTO, ActivitiesResponseDTO } from "./dtos/TransactionDTO";
 
-export interface MercadoPagoScrapperOptions {
+export interface MercadoPagoScraperOptions {
   /**
    * Timeout in milliseconds to wait until user completes the login manually.
    * Default: 5 minutes (300000ms)
@@ -28,19 +28,19 @@ export interface LoginData {
   csrfToken?: string;
 }
 
-// Interfaz para tipar los eventos del scrapper de forma fuerte.
-export declare interface MercadoPagoScrapper {
+// Interfaz para tipar los eventos del scraper de forma fuerte.
+export declare interface MercadoPagoScraper {
   on(event: "logged", listener: (data: LoginData) => void): this;
   on(event: "login_error", listener: (error: Error) => void): this;
   on(event: "browser_closed", listener: () => void): this;
 }
 
-export class MercadoPagoScrapper extends EventEmitter {
+export class MercadoPagoScraper extends EventEmitter {
   private browser: Browser | null = null;
-  private options: MercadoPagoScrapperOptions;
+  private options: MercadoPagoScraperOptions;
   public sessionData: LoginData | null = null;
 
-  constructor(options: MercadoPagoScrapperOptions = {}) {
+  constructor(options: MercadoPagoScraperOptions = {}) {
     super();
     this.options = {
       timeout: options.timeout || 300000,

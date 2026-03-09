@@ -1,4 +1,4 @@
-# MercadoPago Scrapper 🤖💸
+# MercadoPago scraper 🤖💸
 
 Una librería ligera y tipada en TypeScript para Node.js que permite extraer las cookies de sesión oficiales manipulando un navegador transparente (mediante Puppeteer). Especialmente diseñada para auditorías, lectura de saldo y conciliación automática interactuando directamente de manera no oficial con las APIs internas web de Mercado Pago.
 
@@ -18,7 +18,7 @@ Una librería ligera y tipada en TypeScript para Node.js que permite extraer las
 Puedes instalarlo mediante NPM:
 
 ```bash
-npm install mp-scrapper puppeteer
+npm install mp-scraper puppeteer
 ```
 
 > **Nota importante para entornos Linux / Docker**: Puppeteer necesita instalar Chromium. Asegúrate de tener los permisos y bibliotecas C++ correspondientes si estas montándolo desde un servidor limpio.
@@ -30,9 +30,9 @@ npm install mp-scrapper puppeteer
 Aquí tienes un ejemplo rápido de cómo instanciar e inicializar la librería, y listar las transacciones más recientes.
 
 ```typescript
-import { MercadoPagoScrapper } from "mp-scrapper";
+import { MercadoPagoScraper } from "mp-scraper";
 
-const mps = new MercadoPagoScrapper({
+const mps = new MercadoPagoScraper({
   timeout: 300000,
   cacheDir: "./.mp_cache", // Recomendado: evitar abrir el login múltiples veces
 });

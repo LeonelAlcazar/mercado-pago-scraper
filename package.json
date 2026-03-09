@@ -1,5 +1,5 @@
 {
-  "name": "mp-scrapper",
+  "name": "mp-scraper",
   "version": "1.0.0",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -14,7 +14,7 @@
   },
   "keywords": [
     "mercadopago",
-    "scrapper",
+    "scraper",
     "puppeteer",
     "mep",
     "api",
@@ -24,7 +24,7 @@
   "author": "",
   "repository": {
     "type": "git",
-    "url": "https://github.com/USER/mp-scrapper.git"
+    "url": "https://github.com/USER/mp-scraper.git"
   },
   "license": "ISC",
   "description": "",
