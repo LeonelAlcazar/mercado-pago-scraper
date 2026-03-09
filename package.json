@@ -1,5 +1,5 @@
 {
-  "name": "mp-scraper",
+  "name": "mercado-pago-scraper",
   "version": "1.0.0",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -24,7 +24,7 @@
   "author": "",
   "repository": {
     "type": "git",
-    "url": "https://github.com/USER/mp-scraper.git"
+    "url": "https://github.com/LeonelAlcazar/mercado-pago-scraper.git"
   },
   "license": "ISC",
   "description": "",
